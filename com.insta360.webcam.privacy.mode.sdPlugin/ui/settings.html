@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Insta360</title>
+<style>body{font:13px system-ui,sans-serif;color:#ddd;background:#2d2d2d;margin:12px}label{display:block;margin:12px 0 5px}input[type=text]{box-sizing:border-box;width:100%;min-width:0;padding:7px;background:#3b3b3b;color:#fff;border:1px solid #666;border-radius:3px}label.check{display:flex;align-items:center;gap:6px}input[type=checkbox]{margin:0;accent-color:#1688db}button{padding:6px 10px;color:#fff;background:#505050;border:1px solid #777;border-radius:4px;white-space:nowrap}button:disabled{opacity:.5}#pathrow{display:flex;gap:5px;align-items:center}#pathrow input{flex:1}#buttons{display:flex;gap:6px;margin-top:9px}p{color:#bcbcbc;font-size:12px;line-height:1.45;overflow-wrap:anywhere;margin:7px 0}.error{color:#ff9e96}</style>
+<label for="exe">CLI path (folder or Insta360CLI.exe)</label><div id="pathrow"><input id="exe" type="text" placeholder="Select Insta360CLI.exe or enter its folder" spellcheck="false"><button id="browse" type="button" disabled>Browse…</button><input id="filePicker" type="file" accept=".exe" tabindex="-1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" aria-hidden="true"></div>
+<label for="camera">Camera (Instance ID or PID)</label><input id="camera" type="text" placeholder="Leave blank for automatic selection" spellcheck="false">
+<div id="buttons"><button id="save" type="button" disabled>Save</button></div>
+<label class="check"><input id="mic" type="checkbox" disabled>Disable microphone</label>
+<p id="status" role="status">Connecting to Stream Deck…</p><p>Mute the microphone when camera privacy mode is enabled.</p>
+<script src="sdpi-components.js"></script>
+<script src="settings.js"></script>
+</html>
